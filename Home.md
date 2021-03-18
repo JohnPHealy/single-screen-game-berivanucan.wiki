@@ -10,6 +10,10 @@ Enemies have path-finding ability, and their target is the player. Player can ch
 
 Player can jump multiple times even when she is not on the ground, I chose to allow air jumps since this is a magical castle and more interesting place than regular castles. Therefore, the physics is different than regular world. 
 
+![The Magical Castle](https://imgur.com/V6JfF99)
+![The Warrior](https://imgur.com/WAV1kbL)
+![Enemy and The Potions](https://imgur.com/mGfGXCc)
+
 ### Instructions
 
 A-D or right-left keys are used for running, space key is jumping, and mouse left click is fighting with the enemy.
