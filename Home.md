@@ -1,0 +1,22 @@
+Welcome to the single-screen-game-berivanucan wiki!
+
+## Game Design
+
+This is a single screen, action-adventure platformer game. In the game, player is a warrior who is trying to collect potions in the magical castle. During this adventure, she must fight with the flying eye monster.
+
+I choose to use dark purple color theme to create a magical castle environment. I used differently-colored point lights to create dark, atmospheric castle. Also, point lights in potions shows the player where to go and what to pick. Enemies have no lights, therefore it is more challenging to see them. 
+
+Enemies have path-finding ability, and their target is the player. Player can choose to run away from them but at the end, she should fight to kill because it gets harder to play while all the enemies are following her and hurting her when they touch the player.  
+
+Player can jump multiple times even when she is not on the ground, I chose to allow air jumps since this is a magical castle and more interesting place than regular castles. Therefore, the physics is different than regular world. 
+
+### Instructions
+
+A-D or right-left keys are used for running, space key is jumping, and mouse left click is fighting with the enemy.
+
+### References
+* https://clembod.itch.io/warrior-free-animation-set
+* https://flippurgatory.itch.io/animated-potion-assets-pack-free
+* https://luizmelo.itch.io/monsters-creatures-fantasy
+* https://arongranberg.com/astar/download
+* https://assetstore.unity.com/packages/2d/environments/medieval-pixel-art-asset-free-130131
