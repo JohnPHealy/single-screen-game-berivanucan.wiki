@@ -25,3 +25,7 @@ A-D or right-left keys are used for running, space key is jumping, and mouse lef
 * https://luizmelo.itch.io/monsters-creatures-fantasy
 * https://arongranberg.com/astar/download
 * https://assetstore.unity.com/packages/2d/environments/medieval-pixel-art-asset-free-130131
+* https://www.epidemicsound.com/artists/christoffer-moe-ditlevsen/
+* https://freesound.org/people/DrMinky/sounds/166184/
+* https://freesound.org/people/Kastenfrosch/sounds/521999/
+* https://freesound.org/people/tonsil5/sounds/416839/
