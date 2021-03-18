@@ -10,7 +10,7 @@ Enemies have path-finding ability, and their target is the player. Player can ch
 
 Player can jump multiple times even when she is not on the ground, I chose to allow air jumps since this is a magical castle and more interesting place than regular castles. Therefore, the physics is different than regular world. 
 
-![Magical Castle](https://imgur.com/a/r0OCxPN)
+[Magical Castle](https://flic.kr/p/2kLXr71)
 
 ### Instructions
 
